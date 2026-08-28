@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Nachiket Tekade | Full Stack Python Developer & Systems Engineer",
   description: "Professional developer portfolio of Nachiket Tekade. Building scalable backends, intelligent AI pipelines, and production-ready applications.",
+  icons: {
+    icon: "/Gemini_Generated_Image_wtd0vlwtd0vlwtd0.png",
+  },
 };
 
 export default function RootLayout({
