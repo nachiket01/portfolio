@@ -24,9 +24,6 @@ export default function Home() {
       <footer className="w-full py-8 border-t border-border-custom bg-background flex items-center justify-center font-sans text-xs text-text-muted">
         <div className="w-[95%] max-w-5xl flex flex-col sm:flex-row items-center justify-between gap-4 px-4 md:px-8">
           <span>© 2026 Nachiket Tekade. All rights reserved.</span>
-          <div className="flex items-center gap-2">
-            <span>Built with Next.js & Tailwind</span>
-          </div>
         </div>
       </footer>
     </main>
